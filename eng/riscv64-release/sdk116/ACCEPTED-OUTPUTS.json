@@ -1,0 +1,85 @@
+{
+  "status": "VERIFIED_IN_DEBIAN13_RISCV64_EMULATION",
+  "files": [
+    {
+      "name": "dotnet-sdk-10.0.116-linux-riscv64.tar.gz",
+      "bytes": 509829069,
+      "sha256": "7219d5711643ad5a8a044659e475f085dd8b67d0c96d0ca853be13de2206ef02"
+    },
+    {
+      "name": "Private.SourceBuilt.Artifacts.10.0.116-servicing.26626.101.linux-riscv64.tar.gz",
+      "bytes": 1072756046,
+      "sha256": "e3990bc4ae3c160c6b3093c487da723cf0396a74fd0abde12fad9d4b4343d682"
+    },
+    {
+      "name": "dotnet-symbols-all-10.0.116-servicing.26626.101-linux-riscv64.tar.gz",
+      "bytes": 51873854,
+      "sha256": "4415f106f813050dd6df35a15b6b6a267c89fd9348cbf0ec10a4d78663e4dc62"
+    },
+    {
+      "name": "dotnet-symbols-sdk-10.0.116-servicing.26626.101-linux-riscv64.tar.gz",
+      "bytes": 34059140,
+      "sha256": "78f8ae72cece96d5962d0dbaf77b536aeb56a1a5e67915a59751a66553ee567f"
+    },
+    {
+      "name": "sdk116-release-trial9-evidence-20261227.tar.gz",
+      "bytes": 281793320,
+      "sha256": "714aad6a548af4566bcab00b0121a32ff954162948e4694a21943a1514943226"
+    },
+    {
+      "name": "sysroot213-clean-offline-inputs-20261227.tar.gz",
+      "bytes": 705458991,
+      "sha256": "634e21d345a887894d9aee8c3a2e891e8f03c638c279b09ec0158662f1816ee2"
+    },
+    {
+      "role": "core",
+      "name": "dotnet-runtime-10.0.16-linux-riscv64.tar.gz",
+      "bytes": 157488156,
+      "sha256": "5ace48d9f2001e6715a9355217019baf4f9c2f184798fbbdc8f1753ee88ba3dc",
+      "fileCount": 192
+    },
+    {
+      "role": "aspnet",
+      "name": "aspnetcore-runtime-10.0.16-linux-riscv64.tar.gz",
+      "bytes": 168729608,
+      "sha256": "d1556f0961a454ddffce5a06005a4f0f21659a78e7d27b73c4c6addf87674f52",
+      "fileCount": 336
+    },
+    {
+      "name": "SDK116-RELEASE-TRIAL9-REPRO-EN-20261226.md",
+      "bytes": 10218,
+      "sha256": "a2734bea8116800606c3f4cd9da3c6b74e27cec47acb5fa26b16029e4cafe8ce"
+    },
+    {
+      "name": "API-CONTRACT-GATE-EN-20261226.md",
+      "bytes": 7782,
+      "sha256": "93c6bb8ca45b57a38a4d3f5fe882aa8ab50ac30cb5b9c22638c0c8b8392079c3"
+    },
+    {
+      "name": "sdk116-trial9-workflows-20261227.log",
+      "bytes": 2821,
+      "sha256": "9208618e94e5bdcd68ef9be0dfb457428a70220b7ba5a3b9c76fc370d2d5c11e"
+    },
+    {
+      "name": "runtime16-minimal-verification-20261227.log",
+      "bytes": 1140,
+      "sha256": "10a7fd404aff91fcf663e3879bf84a3b6a357b7e6737da39a4e7b33d037de022"
+    },
+    {
+      "name": "runtime-packaging-content-ledger.json",
+      "bytes": 134305,
+      "sha256": "26b15f5b37a10f5349cc85846e7d0958c143a0d3f19c060ee444483be0959a95"
+    },
+    {
+      "name": "riscv-smoke-trial9-20261227.log",
+      "bytes": 5881,
+      "sha256": "b1217a3cfee68790559016fe12cf4bb2c8cec2fdbfa35feb8e3e3af6ed717f8a"
+    },
+    {
+      "name": "sdk116-trial9-verification-tools-and-reports-r2-20261227.zip",
+      "bytes": 34592281,
+      "sha256": "084680f6f0cc119993f5e59c8fd707dc84edd5d60d035c97279ea95a5f9532cb"
+    }
+  ],
+  "scope": "Recorded version/API and Debian13 RISC-V64 emulation acceptance; no physical-hardware/full-Microsoft-matrix/second-build identity claim"
+}

@@ -1,0 +1,49 @@
+{
+  "upstreamVmrRevision": "70751fcf866e05a69b085a8d9e233b5da81aef80",
+  "upstreamRuntimeRevision": "e90aefe1c96f1632dd6892fb72fc179ef60d64a6",
+  "sourceArchiveSha256": "bca3b081fa323619f9a567e1f4152e775c370d2f3204a43846e3ee75e39d5910",
+  "sdkProductVersion": "10.0.116",
+  "runtimeProductVersion": "10.0.16",
+  "officialBuildId": "20261226.1",
+  "shippingVersions": true,
+  "patchesInApplicationOrder": [
+    {
+      "file": "patches/jobmonitor.patch",
+      "sha256": "3baf2e78293a69854fe994f449a0c4c7e7f11509fb52d579ab2158720b80a1f5",
+      "applyDirectory": null
+    },
+    {
+      "file": "patches/sdk-redist.patch",
+      "sha256": "c59730e0920c74d50b386c8e791b4c4ce18fd1d666bc587a0ce9312876fbdd3f",
+      "applyDirectory": null
+    },
+    {
+      "file": "patches/fsharp.patch",
+      "sha256": "b587d6d21e9be3d90483bd01a7df1432aae91058b1b53c40dabf81154bf71429",
+      "applyDirectory": "src/fsharp"
+    },
+    {
+      "file": "patches/aspnet-api.patch",
+      "sha256": "6f17d21d67a6dbf55581546022a7bcbdae3a99d75ebe0d7b8f38027a5d281d7a",
+      "applyDirectory": "src/aspnetcore"
+    },
+    {
+      "file": "patches/httpsys-error.patch",
+      "sha256": "4c5fbea3055183975d472f6806205cd3153118b0cef7928add274ef3e68b862d",
+      "applyDirectory": "src/aspnetcore"
+    },
+    {
+      "file": "patches/stable-iis-obsolete-message.patch",
+      "sha256": "f42c0c3f66f7adb993048ddeb2242838f120cd3613cdd8d6a41f47413d339106",
+      "applyDirectory": "src/aspnetcore"
+    }
+  ],
+  "acceptedSourceSha256Lf": {
+    "src/arcade/src/Microsoft.DotNet.Helix/JobMonitor/Microsoft.DotNet.Helix.JobMonitor.csproj": "1cc4fcd9d75e4b90cd8f14635f98ff6b88af561a5cdc0acdd04a0f159c061f50",
+    "src/sdk/src/Layout/redist/redist.csproj": "b65e934bc3bc4b134fa1eadff92afd24b824e880e72e6f089ed997573be4beb4",
+    "src/fsharp/FSharpBuild.Directory.Build.targets": "503ceab61c91bde715f4579d9c28a5774e2d5d0abafe71015c4910711ea255d7",
+    "src/aspnetcore/src/Servers/HttpSys/src/SourceBuildStubs.cs": "ee0fa50745f3fd8122a236783c20086b0c0fd119fbfb076527936c6821ad9662",
+    "src/aspnetcore/src/Servers/IIS/IIS/src/SourceBuildStubs.cs": "5f5009cc659186278f7b19b25492c28310ac1fab2c54a493729196fe3022caaf"
+  },
+  "sourceIdentityNote": "Vendor patches are additional changes to the declared upstream base; they are not claimed to be present in that upstream commit."
+}

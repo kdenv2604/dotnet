@@ -1,0 +1,68 @@
+{
+  "sdkVersion": "10.0.116",
+  "bootstrapVersion": "10.0.115",
+  "sourceArchive": {
+    "sha256": "bca3b081fa323619f9a567e1f4152e775c370d2f3204a43846e3ee75e39d5910",
+    "url": "https://codeload.github.com/dotnet/dotnet/tar.gz/refs/tags/v10.0.116"
+  },
+  "officialSdk": {
+    "file": "dotnet-sdk-10.0.115-linux-x64-OFFICIAL-BOOTSTRAP.tar.gz",
+    "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.115/dotnet-sdk-10.0.115-linux-x64.tar.gz",
+    "sha512": "01bf048cf0495a7ce76be07b9623d385c9d9f172237d0267ded25c31f4b19604d74f1d328d0ee5fe6bcfb23cb20c41fb072c9b84fce6582c20edb1e3d93ea012",
+    "bytes": 239895996
+  },
+  "officialPsb": {
+    "file": "Private.SourceBuilt.Artifacts.10.0.115-servicing.26529.108.centos.10-x64.tar.gz",
+    "url": "https://builds.dotnet.microsoft.com/dotnet/source-build/Private.SourceBuilt.Artifacts.10.0.115-servicing.26529.108.centos.10-x64.tar.gz",
+    "sha512": "db58a1227db77706b88cfbda427af91a10875ddc0998ed8a6523a70b9a377636ad4aef954ba21697712f7d203b84c1522917b108603e1f6097e69985c675fac4",
+    "bytes": 1387597622
+  },
+  "originalPsbFileCount": 369,
+  "preparedPsbFileCount": 375,
+  "additions": [
+    {
+      "file": "microsoft.aspnetcore.app.runtime.linux-x64.10.0.15.nupkg",
+      "sha256": "68e9d3852c95670d001e05b0bee66bd5887efa25c63d12009f07863f97b97929",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-x64/10.0.15/microsoft.aspnetcore.app.runtime.linux-x64.10.0.15.nupkg"
+    },
+    {
+      "file": "microsoft.codeanalysis.publicapianalyzers.3.3.3.nupkg",
+      "sha256": "b103d7505a641f7011129b9d0b9a592d47fc643691e12d0ec7a85e69d361693b",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.publicapianalyzers/3.3.3/microsoft.codeanalysis.publicapianalyzers.3.3.3.nupkg"
+    },
+    {
+      "file": "microsoft.netcore.app.crossgen2.linux-x64.10.0.15.nupkg",
+      "sha256": "6278f29e8977e8bfacdd86f69f23dba5fb1f1ec258888cb9456ef8148be31319",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.crossgen2.linux-x64/10.0.15/microsoft.netcore.app.crossgen2.linux-x64.10.0.15.nupkg"
+    },
+    {
+      "file": "microsoft.netcore.app.runtime.linux-x64.10.0.15.nupkg",
+      "sha256": "4f48051ab89575999f426340665f1fa0f7545829b331902a9d993d513fe4a338",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-x64/10.0.15/microsoft.netcore.app.runtime.linux-x64.10.0.15.nupkg"
+    },
+    {
+      "file": "runtime.linux-x64.microsoft.netcore.ilasm.10.0.15.nupkg",
+      "sha256": "9c430d5d61891e08a6c801863e975575d7950f17394fcd39b98db5b4caac518f",
+      "url": "https://api.nuget.org/v3-flatcontainer/runtime.linux-x64.microsoft.netcore.ilasm/10.0.15/runtime.linux-x64.microsoft.netcore.ilasm.10.0.15.nupkg"
+    },
+    {
+      "file": "runtime.linux-x64.microsoft.netcore.ildasm.10.0.15.nupkg",
+      "sha256": "d031a4b6a82d382c41bc5d837d687e778daab8f6bd885e4dfa1e0a603a974904",
+      "url": "https://api.nuget.org/v3-flatcontainer/runtime.linux-x64.microsoft.netcore.ildasm/10.0.15/runtime.linux-x64.microsoft.netcore.ildasm.10.0.15.nupkg"
+    }
+  ],
+  "acceptedPsbAudit": {
+    "status": "EXACT_OFFICIAL_PSB_PLUS_SIX_DECLARED_ADDITIONS",
+    "officialArchiveSha512": "db58a1227db77706b88cfbda427af91a10875ddc0998ed8a6523a70b9a377636ad4aef954ba21697712f7d203b84c1522917b108603e1f6097e69985c675fac4",
+    "unchangedOriginalFiles": 369,
+    "totalPreparedFiles": 375,
+    "additionsSha256": {
+      "runtime.linux-x64.microsoft.netcore.ilasm.10.0.15.nupkg": "9c430d5d61891e08a6c801863e975575d7950f17394fcd39b98db5b4caac518f",
+      "runtime.linux-x64.microsoft.netcore.ildasm.10.0.15.nupkg": "d031a4b6a82d382c41bc5d837d687e778daab8f6bd885e4dfa1e0a603a974904",
+      "microsoft.codeanalysis.publicapianalyzers.3.3.3.nupkg": "b103d7505a641f7011129b9d0b9a592d47fc643691e12d0ec7a85e69d361693b",
+      "microsoft.netcore.app.runtime.linux-x64.10.0.15.nupkg": "4f48051ab89575999f426340665f1fa0f7545829b331902a9d993d513fe4a338",
+      "microsoft.aspnetcore.app.runtime.linux-x64.10.0.15.nupkg": "68e9d3852c95670d001e05b0bee66bd5887efa25c63d12009f07863f97b97929",
+      "microsoft.netcore.app.crossgen2.linux-x64.10.0.15.nupkg": "6278f29e8977e8bfacdd86f69f23dba5fb1f1ec258888cb9456ef8148be31319"
+    }
+  }
+}

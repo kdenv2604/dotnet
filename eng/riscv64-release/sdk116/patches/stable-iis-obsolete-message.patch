@@ -1,0 +1,11 @@
+--- a/src/Servers/IIS/IIS/src/SourceBuildStubs.cs
++++ b/src/Servers/IIS/IIS/src/SourceBuildStubs.cs
+@@ -104,7 +104,7 @@
+         /// <c>null</c> if the server does not support the <see cref="IServerVariablesFeature"/> feature.
+         /// May return null or empty if the variable does not exist or is not set.
+         /// </returns>
+-        [Obsolete("This is obsolete and will be removed in a future version. Use HttpContextServerVariableExtensions.GetServerVariable instead.")]
++        [Obsolete("This is obsolete and will be removed in a future version. Use GetServerVariable instead.")]
+         public static string? GetIISServerVariable(this HttpContext context, string variableName) => null;
+     }
+ 

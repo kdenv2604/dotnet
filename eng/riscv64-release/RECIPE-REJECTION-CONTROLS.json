@@ -1,0 +1,26 @@
+{
+  "status": "THREE_REJECTION_CONTROLS_PASSED",
+  "controls": [
+    {
+      "control": "already-patched-source",
+      "status": "rejected",
+      "exitCode": 1,
+      "expectedDiagnostic": "patch does not apply"
+    },
+    {
+      "control": "changed-patch-bytes",
+      "status": "rejected",
+      "exitCode": 1,
+      "expectedDiagnostic": "Patch digest mismatch"
+    },
+    {
+      "control": "wrong-bootstrap-archive",
+      "status": "rejected",
+      "exitCode": 1,
+      "expectedDiagnostic": "Input digest mismatch"
+    }
+  ],
+  "preparedSourceUnchanged": true,
+  "invalidBootstrapOutputRemainedEmpty": true,
+  "scope": "Public preparation/source-patch guards; no product rebuild or replacement"
+}

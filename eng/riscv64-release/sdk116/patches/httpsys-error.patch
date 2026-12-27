@@ -1,0 +1,27 @@
+--- a/src/Servers/HttpSys/src/SourceBuildStubs.cs
++++ b/src/Servers/HttpSys/src/SourceBuildStubs.cs
+@@ -801,8 +801,11 @@
+         /// <returns>
+         /// A reference to the <see cref="IWebHostBuilder" /> parameter object.
+         /// </returns>
++        /// <exception cref="PlatformNotSupportedException">
++        /// This source-build stub always throws immediately without accessing the host builder.
++        /// </exception>
+         [SupportedOSPlatform("windows")]
+-        public static IWebHostBuilder UseHttpSys(this IWebHostBuilder hostBuilder) => hostBuilder;
++        public static IWebHostBuilder UseHttpSys(this IWebHostBuilder hostBuilder) => throw new PlatformNotSupportedException("HTTP.sys is unavailable in this .NET build.");
+ 
+         /// <summary>
+         /// Specify Http.sys as the server to be used by the web host.
+@@ -816,7 +819,10 @@
+         /// <returns>
+         /// A reference to the <see cref="IWebHostBuilder" /> parameter object.
+         /// </returns>
++        /// <exception cref="PlatformNotSupportedException">
++        /// This source-build stub always throws immediately without accessing the host builder or invoking the options callback.
++        /// </exception>
+         [SupportedOSPlatform("windows")]
+-        public static IWebHostBuilder UseHttpSys(this IWebHostBuilder hostBuilder, Action<HttpSysOptions> options) => hostBuilder;
++        public static IWebHostBuilder UseHttpSys(this IWebHostBuilder hostBuilder, Action<HttpSysOptions> options) => throw new PlatformNotSupportedException("HTTP.sys is unavailable in this .NET build.");
+     }
+ }

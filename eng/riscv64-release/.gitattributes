@@ -1,0 +1,3 @@
+* text eol=lf
+# Preserve hashed diff context, including the space representing a blank line.
+*.patch -whitespace
