@@ -57,9 +57,25 @@
   "scope": "Full .NET10 HTTP.sys stub source plus the exact proposed xUnit tests in an isolated stable .NET10 harness; not a full repository build",
   "baselineNote": "Official release/10.0 has no stub file. The runtime-behavior baseline is the prerequisite HTTP.sys API backport before the fail-fast change.",
   "upstreamPullRequest": "https://github.com/dotnet/aspnetcore/pull/71364",
-  "upstreamHead": "e9f672d5b1151c7e84183243c7f699d912b9cf20",
+  "upstreamHead": "190001617e59e265b399c69e0f273182a3af4e86",
   "ourProductSourceUnchanged": true,
   "newFilesArePostBuildRegressionCoverage": true,
-  "repositoryIntegration": "Use Reference items per release/10.0 ResolveReferences.targets; the initial ProjectReference descriptor failed CI restore and was corrected without changing the product stub or xUnit source.",
-  "branchNativeCi": "new head queued; do not report all checks passed"
+  "repositoryIntegration": "Use Reference items per release/10.0 ResolveReferences.targets and enable the nullable context explicitly for the linked stub source. These test-project corrections do not change the product stub or xUnit source.",
+  "branchNativeCi": {
+    "status": "RUNNING_NOT_YET_VERIFIED",
+    "head": "190001617e59e265b399c69e0f273182a3af4e86",
+    "builds": [1748166, 1748167],
+    "previousAttempts": [
+      {
+        "builds": [1748162, 1748163],
+        "head": "4b6b9b94456e6f639e1563f5d5568e561c57a7e1",
+        "failure": "The new project used a ProjectReference item; servicing reference resolution requires a Reference item. Corrected in e9f672d."
+      },
+      {
+        "builds": [1748164, 1748165],
+        "head": "e9f672d5b1151c7e84183243c7f699d912b9cf20",
+        "failure": "CS8632 compiling nullable annotations from the complete linked stubs in the new test project. Nullable context explicitly enabled in 1900016."
+      }
+    ]
+  }
 }

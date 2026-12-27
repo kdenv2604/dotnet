@@ -47,3 +47,8 @@ candidate cases**. The baseline failures are required regression controls.
 The branch-native project and complete repository build use the servicing
 repository's normal pinned toolchain and CI. The standalone run is narrower
 than those checks; its result must not be reported as a complete upstream CI run.
+The test project uses the servicing branch's `Reference` convention and enables
+nullable annotations for the complete linked API stubs. The earlier CI failures
+that exposed those two integration mistakes are retained in `RESULTS.json`;
+neither reference-resolution checks nor nullable diagnostics were disabled.
+The latest recorded CI attempt is still running, rather than a verified pass.
