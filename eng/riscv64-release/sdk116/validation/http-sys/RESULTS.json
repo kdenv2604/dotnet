@@ -1,0 +1,63 @@
+{
+  "status": "NET10_API_BACKPORT_TWO_FAILURES_CANDIDATE_TWO_PASSES",
+  "base": "release/10.0",
+  "baseRevision": "1af772f29710fd18a9257150f56fa143722304ed",
+  "sdk": "10.0.403",
+  "cases": [
+    {
+      "case": "api-backport-before-failfast",
+      "exitCode": 1,
+      "counters": {
+        "total": "2",
+        "executed": "2",
+        "passed": "0",
+        "failed": "2",
+        "error": "0",
+        "timeout": "0",
+        "aborted": "0",
+        "inconclusive": "0",
+        "passedButRunAborted": "0",
+        "notRunnable": "0",
+        "notExecuted": "0",
+        "disconnected": "0",
+        "warning": "0",
+        "completed": "0",
+        "inProgress": "0",
+        "pending": "0"
+      },
+      "sourceSha256": "d3d2038835096c64c34c8d74b86ffa295a07da542594d678a7519119d50308d4",
+      "testSha256": "6ffb179a163030e2c0c6f0100059dc34314e63c60f00fcfa51f75cca40daba68"
+    },
+    {
+      "case": "candidate",
+      "exitCode": 0,
+      "counters": {
+        "total": "2",
+        "executed": "2",
+        "passed": "2",
+        "failed": "0",
+        "error": "0",
+        "timeout": "0",
+        "aborted": "0",
+        "inconclusive": "0",
+        "passedButRunAborted": "0",
+        "notRunnable": "0",
+        "notExecuted": "0",
+        "disconnected": "0",
+        "warning": "0",
+        "completed": "0",
+        "inProgress": "0",
+        "pending": "0"
+      },
+      "sourceSha256": "797e7eb7d8accc3e1ca4498804cbd5a16acba69451bf061b14bcbbc80aa3ec4d",
+      "testSha256": "6ffb179a163030e2c0c6f0100059dc34314e63c60f00fcfa51f75cca40daba68"
+    }
+  ],
+  "productionSourceMatchesAcceptedRuntime16": true,
+  "scope": "Full .NET10 HTTP.sys stub source plus the exact proposed xUnit tests in an isolated stable .NET10 harness; not a full repository build",
+  "baselineNote": "Official release/10.0 has no stub file. The runtime-behavior baseline is the prerequisite HTTP.sys API backport before the fail-fast change.",
+  "upstreamPullRequest": "https://github.com/dotnet/aspnetcore/pull/71364",
+  "upstreamHead": "4b6b9b94456e6f639e1563f5d5568e561c57a7e1",
+  "ourProductSourceUnchanged": true,
+  "newFilesArePostBuildRegressionCoverage": true
+}

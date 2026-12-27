@@ -145,3 +145,9 @@ release manifest/evidence. Verify the release manifest's two signatures with
 independently trusted BlockPost release public keys before installing an
 archive. Do not treat a checksum downloaded beside an archive as authentication.
 Source publication alone is not a signed binary release.
+
+Additional HTTP.sys regression coverage and a portable before/after replay are
+in [validation/http-sys](validation/http-sys/README.md). The upstream proposal
+targets ASP.NET Core `release/10.0`. These tests were added after the accepted
+build; the six product-source patches, accepted source hashes and archive bytes
+remain unchanged.
