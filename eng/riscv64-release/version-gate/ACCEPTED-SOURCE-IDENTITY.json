@@ -1,0 +1,6 @@
+{
+  "acceptedGateDllSha256": "5aa8dcfc3f3707c1292c22665765fe594ae4c5583c8fc2848747c878ed8eb6d3",
+  "programCsSha256": "39e7262a55d514681b82ebd8c8351fc520de36a958b6d7a9dc68e6ba5d1bb91d",
+  "programChecksumPresentInExistingBuildPdb": true,
+  "scope": "Same existing validator binary used in both accepted full archive scans; source checksum recorded in its existing build PDB"
+}

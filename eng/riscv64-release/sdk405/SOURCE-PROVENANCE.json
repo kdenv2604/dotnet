@@ -1,0 +1,25 @@
+{
+  "upstreamVmrRevision": "13555f31c663b9fca05fc48a172e8be68c334d5c",
+  "sourceArchiveSha256": "d5dfaa02c1b55af6ef5be5d19c46499cb76dbb721fbaa9d76527cb46e0640fe9",
+  "sdkProductVersion": "10.0.405",
+  "runtimeProductVersion": "10.0.16",
+  "officialBuildId": "20261227.1",
+  "shippingVersions": true,
+  "patchesInApplicationOrder": [
+    {
+      "file": "patches/sdk-redist.patch",
+      "sha256": "c59730e0920c74d50b386c8e791b4c4ce18fd1d666bc587a0ce9312876fbdd3f",
+      "applyDirectory": null
+    },
+    {
+      "file": "patches/jobmonitor.patch",
+      "sha256": "6f86a5b5bd0d652cd4c795ef1d90af54b6668f9e3a9f1cf398f70ca3e2613191",
+      "applyDirectory": null
+    }
+  ],
+  "acceptedSourceSha256Lf": {
+    "src/arcade/src/Microsoft.DotNet.Helix/JobMonitor/Microsoft.DotNet.Helix.JobMonitor.csproj": "0d4ff25d94f70de6cad7fc1bad19d1ebd0be1f8964155786d3469d6eaff6b945",
+    "src/sdk/src/Layout/redist/redist.csproj": "80147b34b296915e6bc8403cd2806619debd44ef43084e57e44224369d3f458a"
+  },
+  "sourceIdentityNote": "Vendor patches are additional to the upstream VMR base. Runtime/ASP.NET shared components retain the accepted SDK116 source/build identity."
+}

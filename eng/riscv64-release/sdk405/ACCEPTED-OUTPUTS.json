@@ -1,0 +1,46 @@
+{
+  "status": "VERIFIED_IN_DEBIAN13_RISCV64_EMULATION",
+  "files": [
+    {
+      "name": "dotnet-sdk-10.0.405-linux-riscv64.tar.gz",
+      "bytes": 510669405,
+      "sha256": "711d2abd733b4d3b886c1d074cf5308a7db045ad99def7dce949c488c01b1588"
+    },
+    {
+      "name": "Private.SourceBuilt.Artifacts.10.0.405-servicing.26627.101.linux-riscv64.tar.gz",
+      "bytes": 1087422800,
+      "sha256": "9badc7eeaf141fa797d8f0e0da5f1fa33c4ace4b0e7478a75519b9bfdeb542be"
+    },
+    {
+      "name": "dotnet-symbols-all-10.0.405-servicing.26627.101-linux-riscv64.tar.gz",
+      "bytes": 55554099,
+      "sha256": "af56223bbc2830d8ad14f3f68b85d977b4425b518424fb739d57afc66ae7e4c9"
+    },
+    {
+      "name": "dotnet-symbols-sdk-10.0.405-servicing.26627.101-linux-riscv64.tar.gz",
+      "bytes": 30308717,
+      "sha256": "9f38b7365e6f2ea43d85c9520afe603568ef8b02777b433b15048a8ff8bc27da"
+    },
+    {
+      "name": "sdk405-release-trial2-build-evidence-r2-20261227.tar.gz",
+      "bytes": 114613908,
+      "sha256": "afb02c6a7fc8b34731c46433caaeaf90970f587c4670e7312c116ef35f6ff64c"
+    },
+    {
+      "name": "sdk405-trial2-verification-evidence-20261227.zip",
+      "bytes": 9506587,
+      "sha256": "cc0e3c5d3237e46657f46118d61c04613710f1ca62eecf640c9985da3b77e009"
+    },
+    {
+      "name": "SDK405-RELEASE-TRIAL2-REPRO-EN-20261227.md",
+      "bytes": 6812,
+      "sha256": "b222fa963ecb97c9f12ad38aad1d10d08ab7712fdb35259ca4af81fb776b053c"
+    },
+    {
+      "name": "README-EN.md",
+      "bytes": 2715,
+      "sha256": "e916b6fdc211c04ccc6cdf2aa982d88a2d1039e26c12c67dad66c01e4978d537"
+    }
+  ],
+  "scope": "Recorded version/API and Debian13 RISC-V64 emulation acceptance; no physical-hardware/full-Microsoft-matrix/second-build identity claim"
+}

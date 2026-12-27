@@ -1,0 +1,14 @@
+--- a/src/arcade/src/Microsoft.DotNet.Helix/JobMonitor/Microsoft.DotNet.Helix.JobMonitor.csproj
++++ b/src/arcade/src/Microsoft.DotNet.Helix/JobMonitor/Microsoft.DotNet.Helix.JobMonitor.csproj
+@@ -1,7 +1,10 @@
+ <Project Sdk="Microsoft.NET.Sdk">
+ 
+   <PropertyGroup>
+-    <TargetFramework>$(NetMinimum)</TargetFramework>
++    <!-- New source-build ports need the current apphost; the minimum framework
++         remains the target for ordinary builds. -->
++    <TargetFramework Condition="'$(DotNetBuildSourceOnly)' != 'true'">$(NetMinimum)</TargetFramework>
++    <TargetFramework Condition="'$(DotNetBuildSourceOnly)' == 'true'">$(NetCurrent)</TargetFramework>
+     <ImplicitUsings>enable</ImplicitUsings>
+     <Nullable>annotations</Nullable>
+     <OutputType>Exe</OutputType>

@@ -1,0 +1,89 @@
+{
+  "sdkVersion": "10.0.405",
+  "bootstrapVersion": "10.0.404",
+  "sourceArchive": {
+    "sha256": "d5dfaa02c1b55af6ef5be5d19c46499cb76dbb721fbaa9d76527cb46e0640fe9",
+    "url": "https://codeload.github.com/dotnet/dotnet/tar.gz/refs/tags/v10.0.405"
+  },
+  "officialSdk": {
+    "sha512": "577d0eb17fec33d029104c5c63a1ab0accc3e28776274abef2218dbac5af18d2109b5406d26b31d76f5c245215e3ba0926a94c20246c672c41847c9e1eb1dc50",
+    "bytes": 243138887,
+    "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-linux-x64.tar.gz"
+  },
+  "officialPsb": {
+    "sha512": "98c6b355f8d517e596590990e85478b9362e57ba235e16c32fd324812a93cbfa32c543e303d12dfb23b1f47cf5c46ad4d7a6d8420b428e75c209ba5e66bbb589",
+    "bytes": 1403567913,
+    "url": "https://builds.dotnet.microsoft.com/dotnet/source-build/Private.SourceBuilt.Artifacts.10.0.404-servicing.26529.119.centos.10-x64.tar.gz"
+  },
+  "originalPsbFileCount": 370,
+  "preparedPsbFileCount": 380,
+  "sharedPsb": {
+    "file": "Private.SourceBuilt.Artifacts.10.0.116-servicing.26626.101.linux-riscv64.tar.gz",
+    "sha256": "e3990bc4ae3c160c6b3093c487da723cf0396a74fd0abde12fad9d4b4343d682",
+    "bytes": 1072756046,
+    "packageCount": 363,
+    "role": "Previously accepted SDK116 runtime/ASP.NET shared components"
+  },
+  "additions": [
+    {
+      "file": "microsoft.aspnetcore.app.runtime.linux-x64.10.0.15.nupkg",
+      "bytes": 12966962,
+      "sha256": "68e9d3852c95670d001e05b0bee66bd5887efa25c63d12009f07863f97b97929",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.app.runtime.linux-x64/10.0.15/microsoft.aspnetcore.app.runtime.linux-x64.10.0.15.nupkg"
+    },
+    {
+      "file": "microsoft.extensions.logging.abstractions.10.0.16.nupkg",
+      "bytes": 809210,
+      "sha256": "9723ec98158c42bdaded0c849fd3549e8aad48333ec001c46b0d133f8b06f4e4",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging.abstractions/10.0.16/microsoft.extensions.logging.abstractions.10.0.16.nupkg"
+    },
+    {
+      "file": "microsoft.extensions.options.10.0.16.nupkg",
+      "bytes": 492795,
+      "sha256": "4f90d08579dc7791da395cfa5943823d4f8f8e031150250e0ed5a2a8d1998680",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.extensions.options/10.0.16/microsoft.extensions.options.10.0.16.nupkg"
+    },
+    {
+      "file": "microsoft.netcore.app.crossgen2.linux-x64.10.0.15.nupkg",
+      "bytes": 12434828,
+      "sha256": "6278f29e8977e8bfacdd86f69f23dba5fb1f1ec258888cb9456ef8148be31319",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.crossgen2.linux-x64/10.0.15/microsoft.netcore.app.crossgen2.linux-x64.10.0.15.nupkg"
+    },
+    {
+      "file": "microsoft.netcore.app.crossgen2.linux-x64.10.0.16.nupkg",
+      "bytes": 12432552,
+      "sha256": "a07916b1adc436a8548b548ee3bb4521e3afcfb5bd8eaaf2da9e78b018f31a58",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.crossgen2.linux-x64/10.0.16/microsoft.netcore.app.crossgen2.linux-x64.10.0.16.nupkg"
+    },
+    {
+      "file": "microsoft.netcore.app.ref.10.0.16.nupkg",
+      "bytes": 7189244,
+      "sha256": "a77bf9e3cd00f9872931e4bc510edf7130a9cbb9c1975cfadcd83c66c3d95819",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.ref/10.0.16/microsoft.netcore.app.ref.10.0.16.nupkg"
+    },
+    {
+      "file": "microsoft.netcore.app.runtime.linux-x64.10.0.15.nupkg",
+      "bytes": 40105291,
+      "sha256": "4f48051ab89575999f426340665f1fa0f7545829b331902a9d993d513fe4a338",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.linux-x64/10.0.15/microsoft.netcore.app.runtime.linux-x64.10.0.15.nupkg"
+    },
+    {
+      "file": "runtime.linux-x64.microsoft.netcore.ilasm.10.0.15.nupkg",
+      "bytes": 701725,
+      "sha256": "9c430d5d61891e08a6c801863e975575d7950f17394fcd39b98db5b4caac518f",
+      "url": "https://api.nuget.org/v3-flatcontainer/runtime.linux-x64.microsoft.netcore.ilasm/10.0.15/runtime.linux-x64.microsoft.netcore.ilasm.10.0.15.nupkg"
+    },
+    {
+      "file": "runtime.linux-x64.microsoft.netcore.ildasm.10.0.15.nupkg",
+      "bytes": 704002,
+      "sha256": "d031a4b6a82d382c41bc5d837d687e778daab8f6bd885e4dfa1e0a603a974904",
+      "url": "https://api.nuget.org/v3-flatcontainer/runtime.linux-x64.microsoft.netcore.ildasm/10.0.15/runtime.linux-x64.microsoft.netcore.ildasm.10.0.15.nupkg"
+    },
+    {
+      "file": "system.text.json.10.0.16.nupkg",
+      "bytes": 2224497,
+      "sha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
+      "url": "https://api.nuget.org/v3-flatcontainer/system.text.json/10.0.16/system.text.json.10.0.16.nupkg"
+    }
+  ]
+}

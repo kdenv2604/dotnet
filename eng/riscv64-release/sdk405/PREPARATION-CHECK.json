@@ -1,0 +1,19 @@
+{
+  "status": "PREPARED_BUILD_NOT_STARTED",
+  "sdkVersion": "10.0.405",
+  "bootstrapVersion": "10.0.404",
+  "officialSdkRegularFilesVerified": 4907,
+  "originalPsbFiles": 370,
+  "shippingVersions": true,
+  "officialBuildId": "20261227.1",
+  "upstreamVmrRevision": "13555f31c663b9fca05fc48a172e8be68c334d5c",
+  "check": "Fresh portable preparation passed, including all pinned inputs and accepted patched source hashes",
+  "productRebuild": false,
+  "scriptSha256": {
+    "prepare.py": "ea21226bda1d19cef8e160307a340c6ab97eb607c5359f7e1a6d2469c5b23105",
+    "sdk405/apply-patches.py": "1c301c3fcd32fc96bdc4d213113275dceb290c79b9cc583b2a61fd7820022341",
+    "sdk405/INPUTS.json": "e25a271db2a938420142bbeb51aa9d3eed59320a592e66db0892aa581b157751",
+    "sdk405/SOURCE-PROVENANCE.json": "fc4dee1bfc7f80fae1dae63330c7196910391552e412edccbe970b98255ad647",
+    "sdk405/build.sh": "ade3ba8f48a01c1313c851e14777cb93f0ce30a7c42908dd1d4f034f73708a7a"
+  }
+}
