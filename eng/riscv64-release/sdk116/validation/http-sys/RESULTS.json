@@ -57,7 +57,9 @@
   "scope": "Full .NET10 HTTP.sys stub source plus the exact proposed xUnit tests in an isolated stable .NET10 harness; not a full repository build",
   "baselineNote": "Official release/10.0 has no stub file. The runtime-behavior baseline is the prerequisite HTTP.sys API backport before the fail-fast change.",
   "upstreamPullRequest": "https://github.com/dotnet/aspnetcore/pull/71364",
-  "upstreamHead": "4b6b9b94456e6f639e1563f5d5568e561c57a7e1",
+  "upstreamHead": "e9f672d5b1151c7e84183243c7f699d912b9cf20",
   "ourProductSourceUnchanged": true,
-  "newFilesArePostBuildRegressionCoverage": true
+  "newFilesArePostBuildRegressionCoverage": true,
+  "repositoryIntegration": "Use Reference items per release/10.0 ResolveReferences.targets; the initial ProjectReference descriptor failed CI restore and was corrected without changing the product stub or xUnit source.",
+  "branchNativeCi": "new head queued; do not report all checks passed"
 }
