@@ -33,6 +33,12 @@ This explicit binary shared-components dependency is part of the recipe.
 Neither AOSC, a rejected intermediate SDK116 nor an inherited NuGet cache is
 used. All upstream licenses remain applicable.
 
+The shared runtime's HTTP.sys fail-fast implementation is also covered by the
+[.NET 10 regression replay](https://github.com/kdenv2604/dotnet/tree/linux-riscv64-10.0.16-verified/eng/riscv64-release/sdk116/validation/http-sys)
+and [upstream servicing PR #71364](https://github.com/dotnet/aspnetcore/pull/71364),
+which targets `release/10.0`. The additional tests leave the accepted shared
+PSB and SDK405 archive bytes unchanged.
+
 ## Preparation and build
 
 Use a new unprivileged Debian 13 x64 build directory, the original source tar,
